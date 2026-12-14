@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-02",
+  "generated": "2026-12-14",
   "repo": "raselrahmanrocky/Avro-Keyboard-Resource",
   "branch": "main",
   "categories": [
@@ -239,6 +239,14 @@
           "description": "Avro keyboard skin: Avro Vista.",
           "size": 127203,
           "sha256": "0b5ed4a0a68a04adbf28011504a7265faf5fa0759aa1efebe96a54c817d09b49"
+        },
+        {
+          "file": "Skins/Default (Classic).avroskin",
+          "name": "Default (Classic)",
+          "type": "skin",
+          "description": "Default (Classic)",
+          "size": 139293,
+          "sha256": "abc4afd9171a1e228fd27ef47bcedc1e744dbd8ddf031c0f59dff4e8f934e21e"
         },
         {
           "file": "Skins/iAvro.avroskin",
